@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "versionCode": 13,
+  "version": "0.1.13",
+  "versionCode": 14,
   "minSdk": 28,
-  "downloadURL": "https://github.com/RealChroma/Nightify-Releases/releases/download/android-v0.1.12/Nightify-Android-0.1.12.apk",
-  "size": 57027440,
-  "sha256": "9152146d29f152324fd82bcc979cabd4f2acc15c9e59f0089099fcfe076558b9",
-  "releaseNotes": "# Nightify for Android 0.1.12\n\n- Now Playing follows the current recording as the queue advances.\n- An open Lyrics screen switches its title and lyrics with the audio, with or without crossfade. Delayed responses from the previous song are discarded.",
+  "downloadURL": "https://github.com/RealChroma/Nightify-Releases/releases/download/android-v0.1.13/Nightify-Android-0.1.13.apk",
+  "size": 57093559,
+  "sha256": "597091642d9bcd9766b4030a37117c73251f2781d87586d16945de96d1fb1c3b",
+  "releaseNotes": "# Nightify for Android 0.1.13\n\n- Interrupted songs can resume when the connection returns. Offline album playback queues the songs available on the device without ending the current song when an unsaved one is tapped.\n- Fixes a case where an old download could hide a usable backup. Missing or truncated audio no longer counts as an available download.\n- Library search finds saved songs by title, artist, or album, with support for accents and reordered words. Search history can be reopened or cleared, and abandoned detail pages no longer pop open after navigating away.\n- Clearing the queue confirms first and leaves the current song and underlying album or playlist intact. Saving a Discovery mix no longer leaves an empty playlist when a save fails.\n- Pending account requests cannot be retried using a different account after switching sign-ins.",
   "certificateSHA256": "ceb1ad068b115bd79168b38301c7302bf02cb887086f2042a1b4cc81411eb173",
-  "sourceCommit": "d8435b31f541d926b21cf953af2835f8603faed7"
+  "sourceCommit": "3af504b90df0d655de163b37a5165281d663220c"
 }
