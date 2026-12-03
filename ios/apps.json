@@ -9,7 +9,7 @@
       "bundleIdentifier": "com.realchroma.nightify.ios",
       "developerName": "RealChroma",
       "subtitle": "Your music, on every screen.",
-      "localizedDescription": "# Nightify for iPhone 0.1.15\n\n- Now Playing updates to the next recording when a song finishes, with or without crossfade.\n- An open Lyrics screen switches its title and lyrics with the audio. It clears the last song's lyrics while loading the new song.",
+      "localizedDescription": "# Nightify for iPhone 0.1.16\n\n- Keeps buffered audio playing through short connection drops. For a longer stall, Nightify tries a saved copy first, then retries online at lower quality. Manual Offline Mode switches to saved audio and preserves the position where possible.\n- Preserves lyrics through disconnects and reopens playback closer to the last position after a restart.\n- Handles calls and other audio interruptions without showing false buffering or resuming after you chose to pause.\n- Search no longer shows results for an old query or account. Recent searches are clearable, and Library results include saved music and private playlists without waiting for the network.\n- Saving a Discovery mix is now a single action that does not leave an empty playlist if the save fails.",
       "iconURL": "https://raw.githubusercontent.com/RealChroma/Nightify-Releases/main/ios/icon.png",
       "tintColor": "A654FF",
       "appPermissions": {
@@ -19,6 +19,14 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.16",
+          "date": "2026-12-03T23:24:18Z",
+          "localizedDescription": "# Nightify for iPhone 0.1.16\n\n- Keeps buffered audio playing through short connection drops. For a longer stall, Nightify tries a saved copy first, then retries online at lower quality. Manual Offline Mode switches to saved audio and preserves the position where possible.\n- Preserves lyrics through disconnects and reopens playback closer to the last position after a restart.\n- Handles calls and other audio interruptions without showing false buffering or resuming after you chose to pause.\n- Search no longer shows results for an old query or account. Recent searches are clearable, and Library results include saved music and private playlists without waiting for the network.\n- Saving a Discovery mix is now a single action that does not leave an empty playlist if the save fails.",
+          "downloadURL": "https://github.com/RealChroma/Nightify-Releases/releases/download/ios-v0.1.16/Nightify-iOS-0.1.16.ipa",
+          "size": 25150288,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.1.15",
           "date": "2026-11-27T01:47:13Z",
