@@ -9,7 +9,7 @@
       "bundleIdentifier": "com.realchroma.nightify.ios",
       "developerName": "RealChroma",
       "subtitle": "Your music, on every screen.",
-      "localizedDescription": "- Saved songs remain available when connectivity drops, including after reopening Nightify.\n- Interrupted downloads stay queued for retry instead of being lost.\n- Trying an unavailable track no longer cuts off a downloaded song that is already playing.\n- Local audio import rejects unreadable files and cleans up interrupted imports.\n- Weak connections can retry a stalled start at lower quality, and repeat mode is saved immediately.",
+      "localizedDescription": "- Play works again after a call, alarm or another app interrupts your music.\n- Music returns at the same spot after a long pause instead of refusing to start.\n- A song that will not load is retried, then skipped, so the queue keeps going.\n- Previous restarts the first song in a queue, and likes appear the moment you tap them.\n- Each tab remembers the page you had open. Tap the tab again to return to its start.\n- Your queue, downloads and sign-in are better protected when the app closes or the phone is locked.\n- Settings shows the exact build you have and warns you if AltStore offers an older one.",
       "iconURL": "https://raw.githubusercontent.com/RealChroma/Nightify-Releases/main/ios/icon.png",
       "tintColor": "A654FF",
       "appPermissions": {
@@ -19,6 +19,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.18",
+          "date": "2026-12-24T10:13:05Z",
+          "localizedDescription": "- Play works again after a call, alarm or another app interrupts your music.\n- Music returns at the same spot after a long pause instead of refusing to start.\n- A song that will not load is retried, then skipped, so the queue keeps going.\n- Previous restarts the first song in a queue, and likes appear the moment you tap them.\n- Each tab remembers the page you had open. Tap the tab again to return to its start.\n- Your queue, downloads and sign-in are better protected when the app closes or the phone is locked.\n- Settings shows the exact build you have and warns you if AltStore offers an older one.",
+          "downloadURL": "https://github.com/RealChroma/Nightify-Releases/releases/download/ios-v0.1.18/Nightify-iOS-0.1.18.ipa",
+          "size": 25769563,
+          "sha256": "2a5002b29d3b23271a5748cabbe1cf66eab4027cd0183420374c7de09e2f9d74",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.1.17",
           "date": "2026-12-13T05:24:20Z",
