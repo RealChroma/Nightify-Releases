@@ -1,11 +1,11 @@
 {
-  "version": "0.1.14",
-  "versionCode": 15,
+  "version": "0.1.15",
+  "versionCode": 16,
   "minSdk": 28,
-  "downloadURL": "https://github.com/RealChroma/Nightify-Releases/releases/download/android-v0.1.14/Nightify-Android-0.1.14.apk",
-  "size": 57126335,
-  "sha256": "6d942df5ba134afecd740e775b7c22ef9a8bb79246c57c9da156cca224f9b19d",
-  "releaseNotes": "- Pending downloads survive outages and app restarts, then retry when connectivity returns.\n- Downloaded songs and albums can be found and played without a connection.\n- Offline queues skip unavailable online tracks without losing saved songs, and keep the current position across app restarts.\n- Invalid or incomplete downloads are no longer offered for playback.",
+  "downloadURL": "https://github.com/RealChroma/Nightify-Releases/releases/download/android-v0.1.15/Nightify-Android-0.1.15.apk",
+  "size": 57142795,
+  "sha256": "442e544bc84ae3122f11080a6837e081f4823caeeccc1e8de31c7f5a585e9497",
+  "releaseNotes": "- Next and Previous always start playing, and Previous restarts the current song first.\n- Playback resumes from headphone and system media controls after the app has closed.\n- Expired song links are refreshed automatically, and a song that will not load is skipped.\n- Music keeps streaming more reliably while the screen is off.\n- Each tab remembers its open page, Back works through your pages, and likes appear instantly.\n- Your queue, downloads and sign-in are better protected when the app closes unexpectedly.",
   "certificateSHA256": "ceb1ad068b115bd79168b38301c7302bf02cb887086f2042a1b4cc81411eb173",
-  "sourceCommit": "d2a51dc2ab23d97aef23bffffbc22997d4d8dcb5"
+  "sourceCommit": "6ae968e3a416ef43a74324b3a61f4497129f6147"
 }
